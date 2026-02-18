@@ -1,0 +1,22 @@
+import random
+
+trials = 1000
+count_sum_7 = 0
+
+for _ in range(trials):
+    die1 = random.randint(1, 6)
+    die2 = random.randint(1, 6)
+    
+    if die1 + die2 == 7:
+        count_sum_7 += 1
+
+experimental_probability = count_sum_7 / trials
+
+print("Experimental Probability of sum = 7:", round(experimental_probability, 3))
+
+
+
+
+#output
+ C:\Users\GIT\Desktop\suprita\Day15_Probability_stats\dice_simulation.py
+Experimental Probability of sum = 7: 0.171
